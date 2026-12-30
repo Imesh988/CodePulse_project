@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="CodePulse is a modern developer knowledge hub covering programming, web development, artificial intelligence, cybersecurity, and developer tools.">
+  <meta property="og:title" content="CodePulse – Developer Knowledge Hub">
+  <meta property="og:description" content="Explore the future of technology with expert developer insights.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero-tech.jpg">
+  <title>CodePulse – Developer Knowledge Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" aria-hidden="true"><div class="loader-mark"><span></span><span></span><span></span></div></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="CodePulse homepage">
+        <span class="brand-icon"><i class="fa-solid fa-code"></i></span>
+        <span>Code<span>Pulse</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="#latest">Latest News</a>
+        <a href="#latest" data-category-link="Programming">Programming</a>
+        <a href="#latest" data-category-link="Web Development">Web Development</a>
+        <a href="#latest" data-category-link="Artificial Intelligence">AI</a>
+        <a href="#latest" data-category-link="Cybersecurity">Cybersecurity</a>
+        <a href="#tools">Developer Tools</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button" id="searchToggle" type="button" aria-label="Open search" aria-expanded="false"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button class="explore-button redirect-button" type="button">Explore More <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="search-panel" id="searchPanel" aria-hidden="true">
+      <div class="search-inner">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="globalSearch" type="search" placeholder="Search articles, topics, and tools..." aria-label="Search content">
+        <button id="searchClose" type="button" aria-label="Close search"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-orb orb-left"></div><div class="hero-orb orb-right"></div>
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span></span> The pulse of modern development</div>
+        <h1>Explore The Future<br>Of <em>Technology</em></h1>
+        <p>Discover the latest innovations, programming knowledge, developer tools, and technology insights.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#featured">Explore Articles <i class="fa-solid fa-arrow-right"></i></a>
+          <button class="secondary-button redirect-button" type="button"><i class="fa-solid fa-compass"></i> Discover Technology</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>250+</strong><span>Deep dives</span></div>
+          <div><strong>42K</strong><span>Developers</span></div>
+          <div><strong>18</strong><span>Expert voices</span></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="code-window">
+          <div class="window-bar"><div><i></i><i></i><i></i></div><span>pulse.engine</span><b>•••</b></div>
+          <div class="code-lines">
+            <div><span>01</span><code><b>const</b> future = <em>await</em> build();</code></div>
+            <div><span>02</span><code><b>class</b> <strong>Innovation</strong> {</code></div>
+            <div><span>03</span><code>&nbsp;&nbsp;learn = <em>true</em>;</code></div>
+            <div><span>04</span><code>&nbsp;&nbsp;create = <em>limitless</em>;</code></div>
+            <div><span>05</span><code>}</code></div>
+          </div>
+          <div class="terminal-status"><span><i></i> Systems active</span><span>v2.6.0</span></div>
+        </div>
+        <div class="floating-chip chip-ai"><i class="fa-solid fa-brain"></i><div><small>AI LAB</small><strong>Intelligence</strong></div></div>
+        <div class="floating-chip chip-code"><i class="fa-solid fa-terminal"></i><div><small>DEV STACK</small><strong>8 languages</strong></div></div>
+      </div>
+    </section>
+
+    <section class="section featured-section" id="featured">
+      <div class="section-heading reveal">
+        <div><span class="section-kicker">Editor’s selection</span><h2>Featured <em>Stories</em></h2></div>
+        <a class="text-link" href="#latest">View all articles <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="featured-grid">
+        <article class="featured-card featured-main reveal">
+          <a class="card-image" href="articles/python-guide.html" aria-label="Read Python guide"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Developer working with code on a dark terminal" loading="eager"><div class="image-shade"></div></a>
+          <div class="featured-copy">
+            <span class="category-badge">Programming</span>
+            <h3><a href="articles/python-guide.html">Python in 2026: Building Faster, Cleaner, and More Intelligent Applications</a></h3>
+            <p>A practical roadmap for modern Python development, from async systems to machine learning workflows.</p>
+            <div class="article-meta"><div class="author"><span class="avatar avatar-one">AM</span><div><strong>Alex Morgan</strong><small>Senior Engineer</small></div></div><div class="meta-details"><span>Dec 28, 2026</span><span><i class="fa-regular fa-clock"></i> 8 min read</span></div></div>
+          </div>
+        </article>
+        <div class="featured-stack">
+          <article class="featured-card compact reveal">
+            <a class="card-image" href="articles/ai-developer-tools.html"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Abstract artificial intelligence visualization" loading="lazy"></a>
+            <div class="compact-copy"><span class="category-badge purple">Artificial Intelligence</span><h3><a href="articles/ai-developer-tools.html">The AI Tools Changing How Developers Ship Software</a></h3><div class="article-meta"><span>Dec 26, 2026</span><span>7 min read</span></div></div>
+          </article>
+          <article class="featured-card compact reveal">
+            <a class="card-image" href="articles/javascript-guide.html"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="JavaScript source code in a professional editor" loading="lazy"></a>
+            <div class="compact-copy"><span class="category-badge blue">Web Development</span><h3><a href="articles/javascript-guide.html">JavaScript Architecture for the Modern Web</a></h3><div class="article-meta"><span>Dec 24, 2026</span><span>10 min read</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section latest-section" id="latest">
+      <div class="section-heading reveal"><div><span class="section-kicker">Fresh from the newsroom</span><h2>Latest <em>Articles</em></h2></div></div>
+      <div class="filter-row reveal" role="group" aria-label="Filter articles">
+        <button class="filter active" type="button" data-category="All">All Stories</button>
+        <button class="filter" type="button" data-category="Programming">Programming</button>
+        <button class="filter" type="button" data-category="Artificial Intelligence">AI</button>
+        <button class="filter" type="button" data-category="Web Development">Web Development</button>
+        <button class="filter" type="button" data-category="Cybersecurity">Cybersecurity</button>
+        <button class="filter" type="button" data-category="Developer Tools">Developer Tools</button>
+        <button class="filter" type="button" data-category="Technology News">Tech News</button>
+      </div>
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card reveal" data-category="Programming" data-search="python guide async typing testing programming">
+          <a class="article-image" href="articles/python-guide.html"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Dark computer terminal displaying Python code" loading="lazy"><span>Programming</span></a>
+          <div class="article-content"><h3><a href="articles/python-guide.html">Python 3.13: Patterns That Make Your Code Faster</a></h3><p>Measure, optimize, and structure Python applications without sacrificing readability.</p><div class="card-footer"><span><i class="fa-regular fa-clock"></i> 8 min</span><a href="articles/python-guide.html">Read article <i class="fa-solid fa-arrow-right"></i></a></div></div>
+        </article>
+        <article class="article-card reveal" data-category="Artificial Intelligence" data-search="artificial intelligence agents machine learning tools">
+          <a class="article-image" href="articles/ai-developer-tools.html"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Artificial intelligence face represented by digital particles" loading="lazy"><span>AI</span></a>
+          <div class="article-content"><h3><a href="articles/ai-developer-tools.html">AI Developer Agents Move Beyond the Autocomplete</a></h3><p>How autonomous coding agents are reshaping reviews, testing, and delivery.</p><div class="card-footer"><span><i class="fa-regular fa-clock"></i> 7 min</span><a href="articles/ai-developer-tools.html">Read article <i class="fa-solid fa-arrow-right"></i></a></div></div>
+        </article>
+        <article class="article-card reveal" data-category="Web Development" data-search="javascript web architecture frontend performance">
+          <a class="article-image" href="articles/javascript-guide.html"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Developer screen filled with JavaScript code" loading="lazy"><span>Web Development</span></a>
+          <div class="article-content"><h3><a href="articles/javascript-guide.html">A Modern JavaScript Architecture Guide</a></h3><p>Build resilient interfaces with modular patterns and thoughtful state boundaries.</p><div class="card-footer"><span><i class="fa-regular fa-clock"></i> 10 min</span><a href="articles/javascript-guide.html">Read article <i class="fa-solid fa-arrow-right"></i></a></div></div>
+        </article>
+        <article class="article-card reveal" data-category="Cybersecurity" data-search="cybersecurity secure coding vulnerabilities supply chain">
+          <a class="article-image" href="contact.html"><img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Cybersecurity lock interface glowing on a screen" loading="lazy"><span>Cybersecurity</span></a>
+          <div class="article-content"><h3><a href="contact.html">The Supply Chain Security Checklist for 2026</a></h3><p>A practical framework for safeguarding dependencies and release pipelines.</p><div class="card-footer"><span><i class="fa-regular fa-clock"></i> 6 min</span><a href="contact.html">Read article <i class="fa-solid fa-arrow-right"></i></a></div></div>
+        </article>
+        <article class="article-card reveal" data-category="Developer Tools" data-search="github git workflow pull request developer tools">
+          <a class="article-image" href="articles/github-guide.html"><img src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Code repository interface on a laptop" loading="lazy"><span>Developer Tools</span></a>
+          <div class="article-content"><h3><a href="articles/github-guide.html">GitHub Workflows That Protect Your Team’s Momentum</a></h3><p>Use branches, automation, and reviews to reduce delivery friction.</p><div class="card-footer"><span><i class="fa-regular fa-clock"></i> 9 min</span><a href="articles/github-guide.html">Read article <i class="fa-solid fa-arrow-right"></i></a></div></div>
+        </article>
+        <article class="article-card reveal" data-category="Technology News" data-search="technology news edge computing cloud hardware">
+          <a class="article-image" href="contact.html"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Detailed close-up of an advanced circuit board" loading="lazy"><span>Technology News</span></a>
+          <div class="article-content"><h3><a href="contact.html">Why Edge Computing Is Becoming the Default</a></h3><p>Latency, resilience, and privacy are pushing compute closer to users.</p><div class="card-footer"><span><i class="fa-regular fa-clock"></i> 5 min</span><a href="contact.html">Read article <i class="fa-solid fa-arrow-right"></i></a></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section trending-section">
+      <div class="trending-panel reveal">
+        <div class="trending-heading"><span class="section-kicker">What developers read</span><h2>Trending <em>Now</em></h2></div>
+        <div class="trending-list">
+          <article class="trend-item"><span class="trend-rank">01</span><a class="trend-thumb" href="articles/ai-developer-tools.html"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&amp;fit=crop&amp;w=250&amp;q=80" alt="AI technology abstract image"></a><div><small>Artificial Intelligence</small><h3><a href="articles/ai-developer-tools.html">Inside the New Generation of Coding Agents</a></h3><span>7 min read</span></div></article>
+          <article class="trend-item"><span class="trend-rank">02</span><a class="trend-thumb" href="articles/javascript-guide.html"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&amp;fit=crop&amp;w=250&amp;q=80" alt="JavaScript code on a laptop screen"></a><div><small>Web Development</small><h3><a href="articles/javascript-guide.html">The Frontend Patterns That Scale</a></h3><span>10 min read</span></div></article>
+          <article class="trend-item"><span class="trend-rank">03</span><a class="trend-thumb" href="articles/python-guide.html"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&amp;fit=crop&amp;w=250&amp;q=80" alt="Python programming environment"></a><div><small>Programming</small><h3><a href="articles/python-guide.html">Python Performance: A Practical Guide</a></h3><span>8 min read</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tools-section" id="tools">
+      <div class="section-heading reveal"><div><span class="section-kicker">Build better</span><h2>Developer <em>Tools</em></h2></div></div>
+      <div class="tools-grid">
+        <article class="tool-card reveal"><div class="tool-icon vscode"><i class="fa-solid fa-code"></i></div><h3>VS Code</h3><p>A fast, extensible editor for every stage of development.</p><a href="articles/github-guide.html">Learn More <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="tool-card reveal"><div class="tool-icon github"><i class="fa-brands fa-github"></i></div><h3>GitHub</h3><p>Collaborate, review, secure, and automate your codebase.</p><a href="articles/github-guide.html">Learn More <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="tool-card reveal"><div class="tool-icon python"><i class="fa-brands fa-python"></i></div><h3>Python</h3><p>Turn ideas into robust applications and intelligent systems.</p><a href="articles/python-guide.html">Learn More <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="tool-card reveal"><div class="tool-icon docker"><i class="fa-brands fa-docker"></i></div><h3>Docker</h3><p>Package applications and dependencies into portable containers.</p><a href="contact.html">Learn More <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="tool-card reveal"><div class="tool-icon postman"><i class="fa-solid fa-paper-plane"></i></div><h3>Postman</h3><p>Design, test, document, and observe APIs with confidence.</p><a href="contact.html">Learn More <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="tool-card reveal"><div class="tool-icon figma"><i class="fa-brands fa-figma"></i></div><h3>Figma</h3><p>Turn product ideas into accessible, collaborative interfaces.</p><a href="articles/javascript-guide.html">Learn More <i class="fa-solid fa-arrow-right"></i></a></article>
+      </div>
+    </section>
+
+    <section class="newsletter-section reveal">
+      <div class="newsletter-glow"></div>
+      <div><span class="section-kicker">CodePulse weekly</span><h2>Stay Ahead Of Technology</h2><p>Get the latest developer insights, programming tutorials, and technology updates.</p></div>
+      <form class="newsletter-form" id="newsletterForm" novalidate><label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" placeholder="Enter your email address" required><button type="submit">Subscribe <i class="fa-solid fa-arrow-right"></i></button><p class="form-message" id="formMessage" role="status"></p></form>
+      <button class="recommended-button redirect-button" type="button"><i class="fa-solid fa-arrow-up-right-from-square"></i> Visit Now</button>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-copy reveal"><span class="section-kicker">About CodePulse</span><h2>Where Technology Meets<br><em>Developer Insight</em></h2><p>CodePulse is a technology knowledge platform focused on programming, development, artificial intelligence, and the modern tools shaping tomorrow. We turn complex subjects into clear, practical ideas for curious builders.</p><a class="text-link" href="about.html">More about us <i class="fa-solid fa-arrow-right"></i></a></div>
+      <div class="about-metrics reveal"><div><strong>250+</strong><span>Technical guides</span></div><div><strong>12</strong><span>Core disciplines</span></div><div><strong>100%</strong><span>Independent insight</span></div></div>
+    </section>
+  </main>
+
+  <div class="redirect-toast" id="redirectToast" role="status" aria-live="polite">
+    <div class="countdown-ring"><span id="countdownNumber">5</span></div>
+    <div class="toast-copy">
+      <strong>Recommended destination</strong>
+      <span id="redirectDestination">Loading destination...</span>
+      <small>Redirecting in <b id="countdownText">5</b> seconds</small>
+    </div>
+    <div class="redirect-actions">
+      <button id="continueRedirect" type="button">Continue Now</button>
+      <button id="cancelRedirect" type="button">Cancel</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand" href="index.html"><span class="brand-icon"><i class="fa-solid fa-code"></i></span><span>Code<span>Pulse</span></span></a><p>Independent technology insight for developers, engineers, and digital creators.</p><div class="socials"><a href="#" aria-label="X social media"><i class="fa-brands fa-x-twitter"></i></a><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div></div>
+      <div class="footer-links"><h3>Explore</h3><a href="#latest">Latest News</a><a href="#featured">Featured Stories</a><a href="#tools">Developer Tools</a><a href="#about">About CodePulse</a></div>
+      <div class="footer-links"><h3>Categories</h3><a href="#latest" data-category-link="Programming">Programming</a><a href="#latest" data-category-link="Artificial Intelligence">Artificial Intelligence</a><a href="#latest" data-category-link="Web Development">Web Development</a><a href="#latest" data-category-link="Cybersecurity">Cybersecurity</a></div>
+      <div class="footer-links"><h3>Company</h3><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 CodePulse. All rights reserved.</span><span>Built for the developer community <i class="fa-solid fa-heart"></i></span></div>
+  </footer>
+
+  <script src="js/redirect-config.js"></script>
+  <script src="js/redirect.js"></script>
+  <script src="js/navigation-redirect.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/articles.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>
